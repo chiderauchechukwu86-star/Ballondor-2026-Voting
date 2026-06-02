@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<!-- info.html -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ballon d'Or Vote - Info</title>
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:linear-gradient(135deg,#050505,#0a3d1f);
+      color:white;
+    }
+
+    .hero{
+      padding:60px 20px;
+      text-align:center;
+    }
+
+    .hero h1{
+      font-size:32px;
+      color:#00ff88;
+      margin-bottom:10px;
+    }
+
+    .hero p{
+      max-width:800px;
+      margin:0 auto;
+      color:#ccc;
+      line-height:1.6;
+    }
+
+    .section{
+      max-width:1000px;
+      margin:40px auto;
+      padding:20px;
+    }
+
+    .player{
+      background:rgba(255,255,255,0.06);
+      border:1px solid rgba(255,255,255,0.1);
+      border-radius:16px;
+      padding:20px;
+      margin-bottom:25px;
+      backdrop-filter: blur(10px);
+    }
+
+    .player img{
+      width:100%;
+      max-height:320px;
+      object-fit:cover;
+      border-radius:12px;
+      margin-bottom:15px;
+    }
+
+    .player h2{
+      color:#00ff88;
+      margin-bottom:10px;
+    }
+
+    .player p{
+      color:#ddd;
+      line-height:1.6;
+    }
+
+    .vote-question{
+      text-align:center;
+      margin:50px 0;
+      font-size:22px;
+      color:#fff;
+    }
+
+    .cta{
+      text-align:center;
+      margin-bottom:60px;
+      font-size:18px;
+      color:#00ff88;
+    }
+    .navbar{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 25px;
+  margin-bottom:20px;
+
+  background:rgba(255,255,255,0.06);
+  border:1px solid rgba(255,255,255,0.12);
+  backdrop-filter:blur(15px);
+  border-radius:16px;
+}
+
+.logo{
+  font-size:18px;
+  font-weight:bold;
+  color:#00ff88;
+}
+
+.links{
+  display:flex;
+  gap:18px;
+}
+
+.links a{
+  text-decoration:none;
+  color:white;
+  font-size:14px;
+  padding:8px 12px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.links a:hover{
+  background:rgba(0,255,136,0.15);
+  color:#00ff88;
+}
+  </style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="logo">Ballon d'Or 2026</div>
+
+  <div class="links">
+    <a href="index.html">Home</a>
+    <a href="info.html">Info</a>
+    <a href="vote.html">Vote</a>
+  </div>
+</nav>
+  <div class="hero">
+    <h1>Who is your Best Player of the Year?</h1>
+    <p>
+      This year has been filled with breathtaking performances, rising stars, and established legends
+      showing why football remains the world’s greatest sport.
+    </p>
+  </div>
+
+  <div class="section">
+
+    <div class="player">
+      <img src="lamine_yamal.jpg" alt="Lamine Yamal" />
+      <h2>Lamine Yamal</h2>
+      <p>
+        The dazzling youngster who emerged as one of Europe’s brightest talents. He won La Liga Player of the Year
+        and Young Player of the Year, playing a crucial role for FC Barcelona from the right wing. His pace, dribbling,
+        creativity, goals, and assists made him a decisive force in both La Liga and the Super Cup.
+      </p>
+    </div>
+
+    <div class="player">
+      <img src="ousmane_dembele.jpg" alt="Ousmane Dembele" />
+      <h2>Ousmane Dembélé</h2>
+      <p>
+        A key figure for PSG this season, helping them secure Ligue 1 glory and a historic Champions League triumph.
+        He delivered in every knockout stage match, providing goals and assists when it mattered most, proving his
+        world-class attacking ability.
+      </p>
+    </div>
+
+    <div class="player">
+      <img src="kvaratskhelia.jpg" alt="Khvicha Kvaratskhelia" />
+      <h2>Khvicha Kvaratskhelia</h2>
+      <p>
+        The Georgian magician played a vital role in PSG’s dominant season, combining flair, creativity, and clutch
+        performances in Ligue 1 and the Champions League. His dribbling and unpredictability made him a nightmare for defenders.
+      </p>
+    </div>
+
+    <div class="player">
+      <img src="declan_rice.jpg" alt="Declan Rice" />
+      <h2>Declan Rice</h2>
+      <p>
+        A midfield engine for Arsenal, bringing leadership, defensive strength, and control. He was instrumental in
+        Arsenal’s campaign this year, stabilizing the midfield, breaking up attacks, and driving the team forward in big matches.
+      </p>
+    </div>
+
+    <div class="player">
+      <img src="michael_olise.jpg" alt="Michael Olise" />
+      <h2>Michael Olise</h2>
+      <p>
+        A creative spark for Bayern Munich, contributing with goals, assists, and playmaking brilliance. His technical
+        ability and vision helped Bayern secure important wins and maintain dominance in domestic and European competitions.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="vote-question">
+    With all this known… who are you voting as the 2026 Ballon d'Or winner?
+  </div>
+
+  <div class="cta">
+    Make your choice⚽
+  </div>
+
+</body>
+</html>

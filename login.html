@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<!-- login.html -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ballon d'Or Vote - Login</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      width:100vw;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:radial-gradient(circle at top,#0a3d1f,#050505 60%);
+      overflow:hidden;
+    }
+
+    .blob{
+      position:absolute;
+      width:450px;
+      height:450px;
+      filter:blur(120px);
+      opacity:0.35;
+      border-radius:50%;
+      animation:float 10s ease-in-out infinite;
+      z-index:0;
+    }
+
+    .blob.one{
+      background:#00ff88;
+      top:-120px;
+      left:-120px;
+    }
+
+    .blob.two{
+      background:#00c2ff;
+      bottom:-120px;
+      right:-120px;
+      animation-delay:3s;
+    }
+
+    @keyframes float{
+      0%,100%{transform:translateY(0)}
+      50%{transform:translateY(25px)}
+    }
+
+    .container{
+      position:relative;
+      z-index:2;
+      width:380px;
+      padding:35px;
+      border-radius:22px;
+      background:rgba(255,255,255,0.07);
+      backdrop-filter:blur(18px);
+      border:1px solid rgba(255,255,255,0.15);
+      box-shadow:0 10px 40px rgba(0,0,0,0.6);
+      color:white;
+      text-align:center;
+    }
+
+    h2{
+      margin-bottom:20px;
+      color:#00ff88;
+      font-size:26px;
+    }
+
+    input{
+      width:100%;
+      padding:12px;
+      margin:10px 0;
+      border:none;
+      border-radius:10px;
+      outline:none;
+    }
+
+    button{
+      width:100%;
+      padding:12px;
+      margin-top:10px;
+      border:none;
+      border-radius:10px;
+      background:linear-gradient(135deg,#00ff88,#00c2ff);
+      color:black;
+      font-weight:bold;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      transform:scale(1.03);
+    }
+
+    .error{
+      color:#ff4d4d;
+      margin-top:10px;
+      font-size:13px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="blob one"></div>
+  <div class="blob two"></div>
+
+  <div class="container">
+    <h2>Ballon d'Or Login</h2>
+
+    <input type="text" id="username" placeholder="Username" />
+    <input type="password" id="password" placeholder="Password" />
+
+    <button onclick="login()">Login</button>
+
+    <div class="error" id="error"></div>
+  </div>
+
+<script>
+  function login(){
+    const u = document.getElementById('username').value;
+    const p = document.getElementById('password').value;
+    const error = document.getElementById('error');
+
+    if(!u || !p){
+      error.innerText = "Please fill all fields";
+      return;
+    }
+
+    if(u.length >= 3 && p.length >= 3){
+      localStorage.setItem('loggedInUser', u);
+      window.location.href = 'index.html';
+    } else {
+      error.innerText = "Invalid credentials";
+    }
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<!-- index.html -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ballon d'Or 2026 Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      background: radial-gradient(circle at top, #0a3d1f, #050505 60%);
+      color:white;
+      overflow-x:hidden;
+    }
+
+    /* NAVBAR */
+    .navbar{
+      position:sticky;
+      top:0;
+      z-index:1000;
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:15px 25px;
+      margin:15px;
+
+      background:rgba(255,255,255,0.06);
+      border:1px solid rgba(255,255,255,0.12);
+      backdrop-filter:blur(15px);
+      border-radius:16px;
+    }
+
+    .logo{
+      font-size:18px;
+      font-weight:bold;
+      color:#00ff88;
+    }
+
+    .links{
+      display:flex;
+      gap:18px;
+    }
+
+    .links a{
+      text-decoration:none;
+      color:white;
+      font-size:14px;
+      padding:8px 12px;
+      border-radius:10px;
+      transition:0.3s;
+    }
+
+    .links a:hover{
+      background:rgba(0,255,136,0.15);
+      color:#00ff88;
+    }
+
+    /* HERO */
+    .hero{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      padding:70px 20px 40px;
+    }
+
+    .hero h1{
+      font-size:52px;
+      color:#00ff88;
+      letter-spacing:1px;
+    }
+
+    .hero p{
+      max-width:750px;
+      margin-top:15px;
+      color:#cfcfcf;
+      line-height:1.7;
+      font-size:16px;
+    }
+
+    .cta{
+      margin-top:25px;
+      display:flex;
+      gap:15px;
+    }
+
+    .btn{
+      padding:12px 22px;
+      border-radius:12px;
+      text-decoration:none;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    .primary{
+      background:linear-gradient(135deg,#00ff88,#00c2ff);
+      color:black;
+    }
+
+    .secondary{
+      background:rgba(255,255,255,0.08);
+      color:white;
+      border:1px solid rgba(255,255,255,0.15);
+    }
+
+    .btn:hover{
+      transform:scale(1.05);
+    }
+
+    /* GRID SECTION */
+    .grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+      padding:40px 30px;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    .card{
+      background:rgba(255,255,255,0.06);
+      border:1px solid rgba(255,255,255,0.12);
+      backdrop-filter:blur(15px);
+      border-radius:18px;
+      padding:25px;
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:translateY(-8px);
+      box-shadow:0 0 25px rgba(0,255,136,0.2);
+    }
+
+    .card h3{
+      color:#00ff88;
+      margin-bottom:10px;
+    }
+
+    .card p{
+      color:#cfcfcf;
+      font-size:14px;
+      line-height:1.6;
+    }
+
+    /* FOOTER CTA */
+    .footer-cta{
+      text-align:center;
+      padding:60px 20px;
+    }
+
+    .footer-cta h2{
+      color:#00ff88;
+      margin-bottom:10px;
+    }
+
+    .footer-cta a{
+      display:inline-block;
+      margin-top:15px;
+      padding:12px 25px;
+      background:linear-gradient(135deg,#00ff88,#00c2ff);
+      color:black;
+      font-weight:bold;
+      border-radius:12px;
+      text-decoration:none;
+    }
+    .logout-btn{
+  background:rgba(255,0,0,0.12);
+  border:1px solid rgba(255,0,0,0.25);
+  color:#ff6b6b;
+  padding:8px 14px;
+  border-radius:10px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.logout-btn:hover{
+  background:rgba(255,0,0,0.2);
+  transform:translateY(-2px);
+}
+  </style>
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <div class="logo">Ballon d'Or 2026</div>
+
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="info.html">Info</a>
+      <a href="vote.html">Vote</a>
+      <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Football Voting Portfolio</h1>
+
+    <p>
+      A premium Ballon d'Or 2026 fan experience platform where performance,
+      legacy, and passion meet. Explore players, study their impact, and
+      decide who deserves the world’s greatest individual football award.
+    </p>
+
+    <div class="cta">
+      <a class="btn primary" href="vote.html">Start Voting</a>
+      <a class="btn secondary" href="info.html">View Players</a>
+    </div>
+  </section>
+
+  <!-- FEATURE CARDS -->
+  <section class="grid">
+
+    <div class="card">
+      <h3>⚽ Player Analysis</h3>
+      <p>Explore detailed breakdowns of top footballers, their stats, and achievements throughout the season.</p>
+    </div>
+
+    <div class="card">
+      <h3>🏆 Ballon d'Or System</h3>
+      <p>A structured voting experience designed to simulate real award decision-making.</p>
+    </div>
+
+    <div class="card">
+      <h3>🌍 Global Voting</h3>
+      <p>Experience a worldwide fan-driven voting system inspired by real football culture.</p>
+    </div>
+
+  </section>
+
+  <!-- FINAL CTA -->
+  <div class="footer-cta">
+    <h2>Ready to choose the best player of 2026?</h2>
+    <a href="vote.html">Enter Voting System</a>
+  </div>
+<script>
+function logout(){
+  if(confirm("Are you sure you want to logout?")){
+
+    // Remove login session
+    localStorage.removeItem("loggedInUser");
+
+    // Redirect to login page
+    window.location.href = "login.html";
+  }
+}
+</script>
+</body>
+</html>
